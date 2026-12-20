@@ -16,7 +16,7 @@
     "highlightjs_language": "javascript"
   },
   "test_runner": {
-    "average_run_time": 5
+    "average_run_time": 2
   },
   "files": {
     "solution": [
