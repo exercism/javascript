@@ -1,9 +1,9 @@
 /* eslint-disable no-unused-vars */
-import { Address } from '../address.js';
-import { Born } from '../born.js';
-import { Lens } from '../lens.js';
-import { Name } from '../name.js';
-import { Person } from '../person.js';
+import { Address } from './address.js';
+import { Born } from './born.js';
+import { Lens } from './lens.js';
+import { Name } from './name.js';
+import { Person } from './person.js';
 
 // Implement the nameLens with the getter and setter
 export const nameLens = new Lens(
